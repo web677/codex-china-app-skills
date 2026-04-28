@@ -20,6 +20,13 @@ cp -r skills/* your-app/.codex/skills/
 请读取 .codex/skills/00-master.md，并根据项目类型自动调用相关 Skills。
 ```
 
+如果你已经同步了最新版，建议额外提示：
+
+```md
+请同时遵循 .codex/skills/18-task-routing-and-delivery.md。
+先识别当前任务属于产品定义、页面设计、代码实现还是评审优化，再按最小充分原则选择相关 Skills。
+```
+
 ## 全局导入
 
 如果你的 Codex 环境支持全局 Skills：
@@ -43,5 +50,5 @@ cp -r skills/* ~/.codex/skills/china-app/
 本项目面向中国大陆 Android/iOS App。
 所有页面、交互、登录、会员、首页、列表、详情、状态设计，必须遵循 codex-china-app-skills。
 禁止欧美 SaaS 风格，禁止空白极简风，禁止邮箱登录优先。
+任务开始前先识别任务类型，并选择最小但足够的 Skills 组合。
 ```
-

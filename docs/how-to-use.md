@@ -7,11 +7,12 @@
 推荐提示词：
 
 ```md
-请读取并严格遵循 .codex/skills/00-master.md 以及相关 Skills。
+请读取并严格遵循 .codex/skills/00-master.md、.codex/skills/18-task-routing-and-delivery.md 和 .codex/skills/19-common-failures-and-corrections.md。
 目标市场：中国大陆。
 目标平台：Android + iOS App。
 不要欧美极简风，不要海外 SaaS 风格。
-先输出完整产品结构，再输出页面结构，再实现代码。
+先识别当前任务类型，再只启用最小但足够的 Skills。
+除非我要求完整方案，否则不要过度展开。
 ```
 
 ## 建议流程
@@ -52,3 +53,30 @@
 必须包含加载态、空状态、未登录态。
 ```
 
+## 推荐升级用法
+
+如果你希望模型更稳，不要一次性要求“直接把 App 做完”，而是按阶段调用：
+
+1. 产品定义阶段
+2. 页面结构阶段
+3. 视觉与状态阶段
+4. 代码实现阶段
+5. 评审优化阶段
+
+## 推荐 Skill 组合
+
+### 最小通用组合
+
+- `00-master`
+- `18-task-routing-and-delivery`
+- `19-common-failures-and-corrections`
+
+其他 Skills 由 `18` 根据任务自动选择，不建议在普通任务里手动全量指定。
+
+## 推荐提示习惯
+
+- 先明确产品类型，再要求模型自动选择 Skills
+- 先要求输出页面结构，再要求实现代码
+- 先要求状态矩阵，再要求补交互细节
+- 最后要求按 `17-review-checklist` 做一次自检
+- 单页或局部任务不要要求输出完整产品方案

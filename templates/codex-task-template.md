@@ -1,35 +1,52 @@
 # Codex Task Template
 
-请读取并严格遵循 `.codex/skills/00-master.md`。
+请读取并严格遵循 `.codex/skills/00-master.md` 和 `.codex/skills/18-task-routing-and-delivery.md`。
 
 ## 任务
 
 为中国大陆 Android/iOS App 实现【页面/功能】。
 
+## 当前阶段
+
+产品定义 / 页面设计 / 代码实现 / 评审优化
+
 ## 产品类型
 
 【工具类 / 内容类 / AI类 / 健康类 / 金融类】
 
-## 必须启用 Skills
+## 目标用户与场景
 
-- 00-master
-- 01-mainland-product-principles
-- 03-login-and-onboarding
-- 04-home-page
-- 05-list-search-filter
-- 06-detail-and-result-page
-- 07-vip-and-monetization
-- 08-growth-retention
-- 17-review-checklist
+- 目标用户：
+- 核心使用场景：
+- 用户当前最想完成的事：
+
+## 商业化与留存
+
+- 商业模式：
+- 会员触发点：
+- 留存方式：
+
+## 风格边界
+
+- 必须像哪些中国大陆 App：
+- 明确不要像哪些产品：
+
+## Skill 选择要求
+
+- 以 `00-master` 为总控
+- 以 `18-task-routing-and-delivery` 负责任务识别与路由
+- 只启用最小但足够的 Skills
+- 不要默认加载全部 Skills
 
 ## 输出要求
 
-1. 先说明页面结构
-2. 说明为什么符合中国大陆用户习惯
-3. 再实现代码
-4. 必须包含 mock 数据
-5. 必须包含加载态、空状态、错误态、未登录态
-6. 代码要组件化
-7. 不要欧美极简风
-8. 不要英文占位文案
-
+1. 先判断当前任务类型，并只说明本次真正启用的 Skills
+2. 先说明产品或页面结构
+3. 说明为什么符合中国大陆用户习惯
+4. 说明转化、留存、信任模块怎么放
+5. 再实现代码
+6. 必须包含 mock 数据或示例数据
+7. 必须包含加载态、空状态、错误态、未登录态
+8. 代码要组件化
+9. 不要欧美极简风
+10. 不要英文占位文案
